@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum-Fraud-Detection | AI Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">Q</div>
+                <div>
+                    <h2>Quantum<span>Guard</span></h2>
+                    <small>FRAUD INTELLIGENCE</small>
+                </div>
+            </div>
+
+            <nav class="navigation">
+                <p class="nav-heading">MAIN MENU</p>
+
+                <a href="#dashboard" class="nav-link active">
+                    <span>▦</span> Dashboard
+                </a>
+
+                <a href="#detection" class="nav-link">
+                    <span>⌕</span> Fraud Detection
+                </a>
+
+                <a href="#transactions" class="nav-link">
+                    <span>⇄</span> Transactions
+                </a>
+
+                <p class="nav-heading">SYSTEM</p>
+
+                <a href="#models" class="nav-link">
+                    <span>◈</span> AI Models
+                </a>
+
+                <a href="#about" class="nav-link">
+                    <span>ⓘ</span> About Project
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="status-dot"></div>
+                <span>System Operational</span>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1>Fraud Intelligence Dashboard</h1>
+                    <p>Monitor, analyze and detect suspicious transactions.</p>
+                </div>
+
+                <div class="topbar-right">
+                    <span class="live-status">
+                        <span class="status-dot"></span>
+                        LIVE SYSTEM
+                    </span>
+                    <div class="profile">QS</div>
+                </div>
+            </header>
+
+            <!-- Dashboard -->
+            <section id="dashboard">
+
+                <div class="welcome-section">
+                    <div>
+                        <h2>Welcome to Quantum-Fraud-Detection</h2>
+                        <p>AI-powered credit card transaction monitoring platform.</p>
+                    </div>
+                    <span class="date-display" id="currentDate"></span>
+                </div>
+
+                <!-- Statistics -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <p>Total Transactions</p>
+                        <h2 id="totalTransactions">0</h2>
+                        <span>Stored in MongoDB</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>Fraud Detected</p>
+                        <h2 id="fraudTransactions">0</h2>
+                        <span>Suspicious predictions</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>Legitimate Transactions</p>
+                        <h2 id="legitimateTransactions">0</h2>
+                        <span>Normal predictions</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>Fraud Detection Rate</p>
+                        <h2 id="fraudRate">0%</h2>
+                        <span>Based on stored predictions</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Fraud Detection -->
+            <section id="detection" class="content-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Transaction Analysis</h2>
+                        <p>Submit transaction features for AI-powered fraud analysis.</p>
+                    </div>
+                    <span class="api-badge">API CONNECTED</span>
+                </div>
+
+                <div class="analysis-card">
+
+                    <form id="transactionForm">
+
+                        <div class="form-heading">
+                            <h3>Transaction Details</h3>
+                            <p>Enter the 30 required transaction features.</p>
+                        </div>
+
+                        <div id="featureInputs" class="feature-grid"></div>
+
+                        <button type="submit" id="analyzeButton">
+                            Analyze Transaction
+                        </button>
+
+                    </form>
+
+                    <div id="predictionResult" class="prediction-result hidden">
+                        <h3>Analysis Results</h3>
+                        <div id="predictionContent"></div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Transactions -->
+            <section id="transactions" class="content-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Recent Transactions</h2>
+                        <p>Transaction records retrieved from MongoDB.</p>
+                    </div>
+
+                    <button id="refreshTransactions" class="secondary-button">
+                        Refresh
+                    </button>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Transaction ID</th>
+                                <th>Random Forest</th>
+                                <th>XGBoost</th>
+                                <th>Classical RBM</th>
+                                <th>Quantum RBM</th>
+                                <th>Date & Time</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="transactionTable">
+                            <tr>
+                                <td colspan="4">Loading transactions...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+            <!-- Models -->
+            <section id="models" class="content-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>AI Model Architecture</h2>
+                        <p>Machine learning models used in this project.</p>
+                    </div>
+                </div>
+
+                <div class="models-grid">
+
+                    <div class="model-card">
+                        <h3>Random Forest</h3>
+                        <p>Ensemble learning model for transaction classification.</p>
+                        <span>CLASSICAL ML</span>
+                    </div>
+
+                    <div class="model-card">
+                        <h3>XGBoost</h3>
+                        <p>Gradient boosting model for fraud prediction.</p>
+                        <span>CLASSICAL ML</span>
+                    </div>
+
+                    <div class="model-card">
+                        <h3>Classical RBM</h3>
+                        <p>Restricted Boltzmann Machine for feature representation.</p>
+                        <span>DEEP LEARNING</span>
+                    </div>
+
+                    <div class="model-card">
+                        <h3>Quantum-Assisted RBM</h3>
+                        <p>Hybrid quantum feature processing with an RBM classifier.</p>
+                        <span>HYBRID QUANTUM ML</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- About -->
+            <section id="about" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>About Quantum-Fraud-Detection</h2>
+                        <p>Credit Card Fraud Detection Using Quantum-Assisted Restricted Boltzmann Machines.</p>
+                    </div>
+                </div>
+            </section>
+
+            <footer>
+                Quantum-Fraud-Detection © 2026 | AI-Powered Fraud Intelligence
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

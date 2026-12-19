@@ -1,0 +1,13 @@
+
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+numpy
+pandas
+scikit-learn
+joblib
+xgboost
+torch
+pennylane
+pymongo

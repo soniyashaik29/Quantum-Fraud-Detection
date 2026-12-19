@@ -1,0 +1,9 @@
+{
+    "simulator": "default.qubit",
+    "number_of_qubits": 4,
+    "embedding": "AngleEmbedding",
+    "rotation": "Y",
+    "entanglement": "CNOT",
+    "measurement": "PauliZ expectation",
+    "quantum_trainable_parameters": false
+}

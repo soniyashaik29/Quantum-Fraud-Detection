@@ -1,0 +1,6 @@
+Model,PR-AUC Rank,Recall Rank,F1 Rank,ROC-AUC Rank
+Logistic Regression,5,5,5,5
+Random Forest,3,3,3,3
+XGBoost,2,2,1,2
+Classical RBM,4,4,4,4
+Quantum-Assisted RBM,1,1,2,1

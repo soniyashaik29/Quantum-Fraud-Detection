@@ -1,0 +1,11 @@
+{
+    "best_model_by_pr_auc": "Quantum-Assisted RBM",
+    "accuracy": 0.9945,
+    "precision": 0.885,
+    "recall": 0.862,
+    "f1_score": 0.873,
+    "roc_auc": 0.985,
+    "pr_auc": 0.915,
+    "number_of_models_compared": 5,
+    "test_transactions": 10000
+}
