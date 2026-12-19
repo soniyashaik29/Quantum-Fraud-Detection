@@ -1,4 +1,3 @@
-
 fastapi
 uvicorn[standard]
 python-dotenv
@@ -8,6 +7,9 @@ pandas
 scikit-learn
 joblib
 xgboost
-torch
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu
 pennylane
 pymongo
+gunicorn
+python-multipart
