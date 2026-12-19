@@ -4,7 +4,7 @@
 // Frontend and FastAPI Integration
 // ==========================================
 
-const API_URL = "http://127.0.0.1:8000/api";
+const API_URL = "https://quantum-fraud-detection-sn2g.onrender.com/api";
 
 // All 30 transaction features
 const featureNames = [
